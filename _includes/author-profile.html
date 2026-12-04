@@ -36,6 +36,13 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
+      {% if author.huggingface %}
+        <li>
+          <a href="https://huggingface.co/{{ author.huggingface }}" itemprop="sameAs" rel="nofollow noopener noreferrer">
+            <img src="{{ '/assets/images/huggingface.svg' | relative_url }}" alt="Hugging Face" style="width: 1em; height: 1em; vertical-align: -0.125em; margin-right: 0.3em; display: inline-block;"> Hugging Face
+          </a>
+        </li>
+      {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.academia %}
