@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Justin Boylan-Toomey"
   pronouns         : # example: "she/her"  
-  bio              : "Lead Machine Learning Engineer"
+  bio              : "Lead Machine Learning Engineer at the Wellcome Trust"
   location         : "London, UK"
   employer         : "Wellcome Trust"
   uri              : # URL
@@ -39,7 +39,7 @@ author:
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0003-8767-0655"
-  semantic         : # URL
+  semantic         : "https://www.semanticscholar.org/author/J.-Boylan-Toomey/2508893172"
   ssrn             : # URL
   pubmed           : # URL
   researchgate     : # URL
