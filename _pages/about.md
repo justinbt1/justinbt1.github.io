@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am the Lead Machine Learning Engineer at the Wellcome Trust. Where I lead model development and research to support Wellcome's mission to support science in solving the urgent health challenges facing everyone globally.  
+I am the Lead Machine Learning Engineer at the Wellcome Trust. Where I lead model development and research to support Wellcome's philanthropic mission to support science in solving the urgent health challenges facing everyone globally.  
 
 I have a background of building impactful machine learning and data solutions in the oil and gas industry. Primarily focused on developing deep learning, natural language processing systems to enable data informed decision making.  
 
